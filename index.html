@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BunnyClothing — Estilo & Versatilidad</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="header__top">
+        <span class="header__tagline"
+          >Envíos gratis en compras mayores a $80.000</span
+        >
+      </div>
+      <nav class="navbar">
+        <div class="navbar__logo">
+          <img
+            src="/img/BunnyLogo.png"
+            alt="Logo BunnyClothing"
+            class="logo-bunny"
+          />
+        </div>
+        <ul class="navbar__links">
+          <li>
+            <a href="#" data-filter="todos" class="nav-link active">Todo</a>
+          </li>
+          <li><a href="#" data-filter="hombre" class="nav-link">Hombre</a></li>
+          <li><a href="#" data-filter="mujer" class="nav-link">Mujer</a></li>
+          <li>
+            <a href="#" data-filter="perfumes" class="nav-link">Perfumes</a>
+          </li>
+          <li>
+            <a href="#" data-filter="accesorios" class="nav-link">Accesorios</a>
+          </li>
+        </ul>
+        <button class="cart-btn" id="cartToggle">
+          <span class="cart-icon">🛍</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__content">
+        <p class="hero__sub">Nueva Colección 2026</p>
+        <h1 class="hero__title">Viste lo que<br /><em>sientes.</em></h1>
+        <p class="hero__desc">Estilo y versatilidad en cada pieza.</p>
+        <button class="hero__cta" id="heroCta">Explorar colección</button>
+      </div>
+      <div class="hero__deco">
+        <div class="hero__circle"></div>
+        <div class="hero__img-wrap">
+          <img src="/img/ImgUno.jpg" alt="Hero fashion" class="hero__img" />
+        </div>
+      </div>
+    </section>
+
+    <!-- BÚSQUEDA -->
+    <section class="search-section">
+      <div class="search-wrap">
+        <input
+          type="text"
+          id="searchInput"
+          class="search-input"
+          placeholder="Buscar productos..."
+        />
+        <span class="search-icon">🔍</span>
+      </div>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <main class="main">
+      <div class="section-header">
+        <h2 class="section-title" id="catalogTitle">Todos los productos</h2>
+        <p class="section-count" id="catalogCount"></p>
+      </div>
+      <div class="catalog" id="catalog"></div>
+    </main>
+
+    <!-- CARRITO LATERAL -->
+    <aside class="cart-sidebar" id="cartSidebar">
+      <div class="cart-header">
+        <h3 class="cart-title">Tu Carrito</h3>
+        <button class="cart-close" id="cartClose">✕</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-footer">
+        <div class="cart-total-row">
+          <span>Total</span>
+          <span class="cart-total" id="cartTotal">$000.000.00</span>
+        </div>
+        <button class="cart-checkout">Finalizar compra</button>
+        <button class="cart-empty" id="cartEmpty">Vaciar carrito</button>
+      </div>
+    </aside>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast"></div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <span class="logo-bunny">🐰</span>
+          <span class="logo-text">BunnyClothing</span>
+          <p>Estilo & Versatilidad</p>
+        </div>
+        <div class="footer__links">
+          <h4>Categorías</h4>
+          <a href="#">Hombre</a>
+          <a href="#">Mujer</a>
+          <a href="#">Perfumes</a>
+          <a href="#">Accesorios</a>
+        </div>
+        <div class="footer__links">
+          <h4>Ayuda</h4>
+          <a href="#">Envíos</a>
+          <a href="#">Devoluciones</a>
+          <a href="#">Contacto</a>
+        </div>
+      </div>
+      <p class="footer__copy">
+        © 2026 BunnyClothing. Todos los derechos reservados.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
